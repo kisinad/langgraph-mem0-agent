@@ -1,0 +1,16 @@
+# Core dependencies for LangGraph + Mem0 integration
+langgraph>=0.2.0
+langchain-openai>=0.1.0
+langchain-google-genai>=1.0.0
+langchain-core>=0.2.0
+mem0ai>=0.1.0
+python-dotenv>=1.0.0
+
+# Optional dependencies for advanced features
+qdrant-client>=1.7.0
+asyncio>=3.4.3
+
+# Development and testing
+pytest>=7.0.0
+black>=23.0.0
+flake8>=6.0.0
