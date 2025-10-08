@@ -68,7 +68,6 @@ response2 = agent.chat("Can you help debug my code?", user_id="alice")
 
 ## 📚 Documentation
 
-- [`article.md`](./article.md) - Complete implementation guide (4,800+ words)
 - [Mem0 Documentation](https://docs.mem0.ai/) - API reference
 - [LangGraph Guide](https://python.langchain.com/docs/langgraph) - State management
 
